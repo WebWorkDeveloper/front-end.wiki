@@ -16,7 +16,7 @@ Each component has a comment, for example
 */
 ```
 
-And next you list dependecies
+And next, you list dependencies
 
 ```
 import 'style.scss'
