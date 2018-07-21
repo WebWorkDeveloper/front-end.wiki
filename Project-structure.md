@@ -1,4 +1,4 @@
-### Project structure
+### src
 ```
 L components/
   L <component_name>/
